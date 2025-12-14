@@ -1,0 +1,45 @@
+.container {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  padding: 25px 80px;
+
+  @media (max-width: 1024px) {
+    padding: 20px;
+  }
+}
+
+.title {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 330px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 20px 40px;
+  border: 1px solid #D9D9D9;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 400;
+  box-shadow: 0px 15px 33px 0px rgba(105, 105, 105, 0.1);
+}
+
+.name {
+  width: 30%;
+}
+
+.position {
+  width: 35%;
+}

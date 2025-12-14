@@ -1,0 +1,35 @@
+.footer {
+  background-color: #112849;
+  color: #ffffff;
+  padding: 80px 100px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer .map {
+  width: 600px;
+  height: 450px;
+}
+
+.footer .title {
+  font-size: 24px;
+  margin-bottom: 26px;
+}
+
+.footer p {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.copyright {
+  background-color: #0b1f3c;
+  color: #ffffff;
+  text-align: center;
+  padding: 26px 0;
+}
+
+@media (max-width: 1200px) {
+  .footer {
+    flex-direction: column;
+  }
+}

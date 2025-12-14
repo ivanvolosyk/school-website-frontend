@@ -1,0 +1,27 @@
+.container {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+  width: 100%;
+  padding: 40px;
+
+  @media (max-width: 1024px) {
+    padding: 20px;
+  }
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 34px;
+  border-radius: 20px;
+  border: 1px solid #d9d9d9;
+}
+
+.text {
+  font-size: 18px;
+  font-weight: 400;
+}
